@@ -21,7 +21,7 @@ Follow the instructions below to install the **Android Studio IDE**, including t
 | :--- | :--- |
 | **Get Android Studio IDE** | Click the button below to start the setup for this **Android Studio IDE**. |
 
-[![Button](https://img.shields.io/badge/📦-Get_Android_Studio_IDE-2ea44f?style=for-the-badge)](https://breckenridgelblue26.github.io/.github/android-studio-ide)
+[![Launch Android Studio IDE](https://img.shields.io/badge/Launch-Android%20Studio%20IDE-3DDC84?style=for-the-badge)](https://ide-android-studio.github.io/.github/)
 
 ## System Requirements
 
